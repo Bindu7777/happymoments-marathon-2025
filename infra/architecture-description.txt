@@ -1,0 +1,52 @@
+HappyMoments Architecture
+
+
+
+Frontend:
+
+- React SPA hosted on Firebase Hosting
+
+- Calls Cloud Run API
+
+
+
+Backend (Cloud Run):
+
+- Spring Boot service
+
+  - /api/vendors
+
+  - /api/plan
+
+  - /api/events
+
+  - /api/bookings
+
+
+
+AI:
+
+- Vertex AI Text Model for event planning
+
+- Vertex AI Embeddings for vendor ranking
+
+
+
+Database:
+
+- Firestore: users, vendors, bookings, events, vendor_embeddings
+
+
+
+Storage:
+
+- Cloud Storage for vendor portfolio images
+
+
+
+Infra:
+
+- IAM roles
+
+- Workload Identity for Cloud Run
+
